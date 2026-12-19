@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+*.pem
+*.key
+client_secret*.json
+credentials*.json
+tokens*.json
+*.sqlite*
+*.db
