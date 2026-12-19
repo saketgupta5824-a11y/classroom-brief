@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "classroom-brief-community": {
+      "type": "streamable-http",
+      "url": "https://classroom-brief-community.plumhill10.chatgpt.site/mcp"
+    }
+  }
+}
