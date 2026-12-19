@@ -1,0 +1,20 @@
+{
+  "name": "classroom-brief-beta",
+  "interface": {
+    "displayName": "Classroom Brief Beta"
+  },
+  "plugins": [
+    {
+      "name": "classroom-brief",
+      "source": {
+        "source": "local",
+        "path": "./plugins/classroom-brief"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Education & Research"
+    }
+  ]
+}
