@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "classroom-brief",
+  "version": "0.1.0-beta.1",
+  "description": "Read your Google Classroom courses, assignments, submission status, teacher announcements and available attachment links. Requires access to the Community beta.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Classroom Brief",
+        "shortDescription": "Google Classroom at a glance",
+        "category": "Education & Research",
+        "capabilities": [
+          "Read"
+        ],
+        "defaultPrompt": "What's due in my classes this week?"
+      }
+    }
+  }
+}
